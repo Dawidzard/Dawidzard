@@ -34,5 +34,4 @@ In progress, not claimed as expertise.
 Amateur astronomy with a 200/1200 Dobsonian — the banner above is my own frame
 of M31, redrawn in ASCII. Chess, diving, calisthenics, singing, 3D printing.
 
-[YouTube](https://www.youtube.com/@itsZhiwy) ·
 [LinkedIn](https://www.linkedin.com/in/david-markovic-3a107a309/)
